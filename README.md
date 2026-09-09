@@ -25,10 +25,10 @@ There is an existing R package called [comtradr](https://cran.r-project.org/pack
 ## Installation
 
 ```r
-# From CRAN (when available)
+# From CRAN
 install.packages("comtrade")
 
-# From GitHub
+# Development version from GitHub
 # install.packages("devtools")
 devtools::install_github("charlescoverdale/comtrade")
 ```
@@ -171,9 +171,18 @@ ct_concordance("27", from = "HS", to = "SITC")
 
 Results are cached locally after the first download so repeated calls are instant and don't touch the API. The cache directory defaults to `tools::R_user_dir("comtrade", "cache")` and can be overridden with `options(comtrade.cache_dir = "/your/path")`. Cache entries expire after 24 hours for trade data and 7 days for reference tables.
 
+## Related packages
+
+| Package | Description |
+|---|---|
+| [`ons`](https://github.com/charlescoverdale/ons) | UK trade flows (goods exports and imports, current account) |
+| [`readoecd`](https://github.com/charlescoverdale/readoecd) | OECD bilateral trade and trade in value added (TiVA) |
+| [`hmrc`](https://github.com/charlescoverdale/hmrc) | UK customs duties and trade tax data |
+| [`ato`](https://github.com/charlescoverdale/ato) | Australian Taxation Office customs and trade data |
+
 ## Data source
 
-All data comes from the [United Nations Comtrade](https://comtradeplus.un.org/) database via the [Comtrade Plus API](https://comtradeapi.un.org/). This package is not affiliated with or endorsed by the United Nations.
+All data comes from the [United Nations Comtrade](https://comtradeplus.un.org/) database via the Comtrade Plus API. API keys are issued through the [UN Comtrade developer portal](https://comtradedeveloper.un.org/). This package is not affiliated with or endorsed by the United Nations.
 
 ## Issues
 
