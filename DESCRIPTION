@@ -1,11 +1,11 @@
 Package: comtrade
 Title: Access and Analyse UN Comtrade International Trade Data
-Version: 0.1.1
+Version: 0.1.2
 Authors@R: 
     person("Charles", "Coverdale", , "charlesfcoverdale@gmail.com", role = c("aut", "cre"))
 Description: Download and analyse international merchandise and services trade
     data from the United Nations Comtrade database
-    <https://comtradeplus.un.org/>. Retrieve bilateral trade flows, compute
+    <https://comtrade.un.org/>. Retrieve bilateral trade flows, compute
     trade analytics (revealed comparative advantage, trade concentration,
     trade balance), and convert between commodity classifications
     (Harmonised System 'HS', Standard International Trade Classification
@@ -21,14 +21,14 @@ Language: en-GB
 URL: https://charlescoverdale.github.io/comtrade/,
         https://github.com/charlescoverdale/comtrade
 BugReports: https://github.com/charlescoverdale/comtrade/issues
-RoxygenNote: 7.3.3
 Depends: R (>= 4.1.0)
 Imports: cli (>= 3.6.0), httr2 (>= 1.0.0), stats, tools, utils
 Suggests: testthat (>= 3.0.0)
 Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.0
 NeedsCompilation: no
-Packaged: 2026-09-09 12:34:52 UTC; charlescoverdale
+Packaged: 2026-12-02 19:54:05 UTC; charlescoverdale
 Author: Charles Coverdale [aut, cre]
 Maintainer: Charles Coverdale <charlesfcoverdale@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-09-09 13:00:08 UTC
+Date/Publication: 2026-12-02 21:00:02 UTC

@@ -1,16 +1,16 @@
-2cd32efaf055b110e7e4b6cb2b585282 *DESCRIPTION
+a7f9ddb9164d434c16208c87f8769f32 *DESCRIPTION
 50c79094b09c2f83ff2f21e80ebd0766 *LICENSE
 4c93531a36bf579d9ea99980bfe7e73a *NAMESPACE
-dcbe1b6a3731e8ad8d52aead35435c5a *NEWS.md
+0325973051215cf33478ef28cbd51d6b *NEWS.md
 fbe9e84e27a5df0740973c10e762f3c9 *R/analytics.R
 47856d53e44d738e3665e6d5e38a8225 *R/comtrade-package.R
 593dc873faa17787587e7fbe8f40d21b *R/concordance.R
 0ccf7871e343f0ce329f8f91646e1a7f *R/key.R
 064d9e81616c68c4369ba806d16e3c10 *R/reference.R
 594bd73e1d43c65d1ee1afe62456611a *R/trade.R
-1013eaf096d261f477876d3f3af18668 *R/utils.R
-0dbe2ad5881f78bf1f0cba668403f196 *README.md
-4599812ab5c7ad39a6780e4704daa66b *man/comtrade-package.Rd
+27063c4765245bbb00324ea4f5e77d30 *R/utils.R
+424019dd41dc6d9f255d809e3be66eea *README.md
+b401a124d7004f8fa4fb91bd30fe8b4a *man/comtrade-package.Rd
 26ab816efea2e2f7b839ff96635cf07b *man/ct_available.Rd
 fab478e32d10df2fda858aa6c7b7db89 *man/ct_balance.Rd
 247f1944fcce224c923ff57d034c877e *man/ct_cache_clear.Rd
@@ -33,4 +33,4 @@ ea5684c5a277560e4a017a64ec7e18e0 *tests/testthat/test-concordance.R
 323860b165c69f8440cf82bb4d39873a *tests/testthat/test-key.R
 20c7850f45185f37db19ca5c269d9bcf *tests/testthat/test-reference.R
 2bdd644c19beaa1d7a666d53e0803ec7 *tests/testthat/test-trade.R
-4ce86be00ba29ece32a5f0c2850f9afe *tests/testthat/test-utils.R
+b05dccdee7ffad6631a0b6a19da7b2d4 *tests/testthat/test-utils.R

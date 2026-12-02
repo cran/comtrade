@@ -1,11 +1,11 @@
 # comtrade
 [![CRAN status](https://www.r-pkg.org/badges/version/comtrade)](https://CRAN.R-project.org/package=comtrade) [![CRAN downloads](https://cranlogs.r-pkg.org/badges/comtrade)](https://CRAN.R-project.org/package=comtrade) [![Total Downloads](https://cranlogs.r-pkg.org/badges/grand-total/comtrade)](https://CRAN.R-project.org/package=comtrade) [![Lifecycle: stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
-**comtrade** provides clean, tidy access to international trade data from the [United Nations Comtrade](https://comtradeplus.un.org/) database directly from R, plus built-in trade analytics (RCA, HHI, trade balance, growth rates, concordance).
+**comtrade** provides clean, tidy access to international trade data from the [United Nations Comtrade](https://comtrade.un.org/) database directly from R, plus built-in trade analytics (RCA, HHI, trade balance, growth rates, concordance).
 
 ## What is UN Comtrade?
 
-The [United Nations Comtrade](https://comtradeplus.un.org/) database is the largest repository of international merchandise trade statistics in the world. Over 200 countries and territories report their annual and monthly trade data to the UN Statistics Division, which standardises, validates, and publishes it in a consistent format. The database covers goods trade from 1962 to the present and services trade from 2000, with commodity detail down to the 6-digit Harmonized System (HS) level.
+The [United Nations Comtrade](https://comtrade.un.org/) database is the largest repository of international merchandise trade statistics in the world. Over 200 countries and territories report their annual and monthly trade data to the UN Statistics Division, which standardises, validates, and publishes it in a consistent format. The database covers goods trade from 1962 to the present and services trade from 2000, with commodity detail down to the 6-digit Harmonized System (HS) level.
 
 Comtrade is the standard data source for bilateral trade flow analysis, gravity models, revealed comparative advantage, trade policy evaluation, and supply chain research. It underpins publications from the World Bank, WTO, UNCTAD, and most academic trade economics research.
 
@@ -130,8 +130,8 @@ ct_growth("GBR", flow = "X", years = 2018:2023)
 ```r
 # What SITC section does HS chapter 27 (mineral fuels) map to?
 ct_concordance("27", from = "HS", to = "SITC")
-#>   from_code          from_desc to_code       to_desc
-#>          27 Mineral fuels, oils       3 Mineral fuels
+#>  from_code           from_desc to_code       to_desc
+#>         27 Mineral fuels, oils       3 Mineral fuels
 ```
 
 ## Functions
@@ -179,10 +179,11 @@ Results are cached locally after the first download so repeated calls are instan
 | [`readoecd`](https://github.com/charlescoverdale/readoecd) | OECD bilateral trade and trade in value added (TiVA) |
 | [`hmrc`](https://github.com/charlescoverdale/hmrc) | UK customs duties and trade tax data |
 | [`ato`](https://github.com/charlescoverdale/ato) | Australian Taxation Office customs and trade data |
+| [`readimf`](https://github.com/charlescoverdale/readimf) | IMF Direction of Trade Statistics (bilateral goods trade) |
 
 ## Data source
 
-All data comes from the [United Nations Comtrade](https://comtradeplus.un.org/) database via the Comtrade Plus API. API keys are issued through the [UN Comtrade developer portal](https://comtradedeveloper.un.org/). This package is not affiliated with or endorsed by the United Nations.
+All data comes from the [United Nations Comtrade](https://comtrade.un.org/) database via the Comtrade Plus API. API keys are issued through the [UN Comtrade developer portal](https://comtradedeveloper.un.org/). This package is not affiliated with or endorsed by the United Nations.
 
 ## Issues
 
